@@ -1,0 +1,4 @@
+# Copie este arquivo para .dev.vars e preencha com os dados do seu projeto Supabase.
+# Nunca publique nem compartilhe a chave SERVICE_ROLE.
+SUPABASE_URL=https://SEU-PROJETO.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=COLE_SUA_CHAVE_SECRET_OU_SERVICE_ROLE
